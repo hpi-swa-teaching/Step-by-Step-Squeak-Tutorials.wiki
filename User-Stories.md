@@ -4,7 +4,7 @@ We agreed that an issue with an estimate of 40 should be completed by the whole 
 User Stories
 ==========
 
-1) As a developer I want to specify a text and a position where an explanation should appear in order to illustrate functionality. ** Estimate => 40 **
+1) As a developer I want to specify a text and a position where an explanation should appear in order to illustrate functionality. **Estimate => 40**
 
 ### Acceptance Criteria:
 	* Enter text as String
