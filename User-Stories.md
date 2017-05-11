@@ -1,0 +1,48 @@
+** Estimates: **
+We agreed that an issue with an estimate of 40 should be completed by the whole team in one week.
+
+User Stories
+==========
+
+1) As a developer I want to specify a text and a position where an explanation should appear in order to illustrate functionality. ** Estimate => 40 **
+
+### Acceptance Criteria:
+	* Enter text as String
+	* Enter position as a block
+	* Text appears always below the rectangle (horizontally centered)
+	* Specify font color and background color for the textbox
+	* Boxs disappears when clicked
+	* Event gets triggered when box is clicked
+
+2) As a developer I want to have the option to apply a half transparent background around the text box, which accepts no clicks in order to focus the viewers attention on the text box.
+
+### Acceptance Criteria:
+	* Specify the RGBA value of the background
+	* Background disappears when text box is clicked	
+	* Textbox is always above background
+
+3) As a developer I want to define a sequence of steps in a specific order and optionally define if background around the text box should be half transparent in order to structure my tutorial.
+
+### Acceptance Criteria:
+	* Click on the text box of one step triggers the next step
+	* Only one step should be visible at a time
+
+4) As a user I want to have three buttons for each step: 'Previous Step', 'Next Step', 'Skip Tutorial' in order to navigate through the sequence.
+
+### Acceptance Criteria:
+	* Developer can specify button texts (for each step and a default text which is displayed when no individual text is set)
+	* Option too disable buttons for one step or for all steps
+
+5) As a user I want to see a progress bar inside the text box in order to see at which point I am in the tutorial.
+
+### Acceptance Criteria:
+	* Progress follows user actions (next, back)
+
+6) As a developer I want to be able to advance the tutorial from my application via an API call in order to adapt the tutorial to specific application interaction.
+
+### Acceptance Criteria:
+	* Go one step forward
+	* Go to specific step
+	* Get current step id
+
+
