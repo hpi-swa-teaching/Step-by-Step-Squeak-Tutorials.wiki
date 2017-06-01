@@ -20,6 +20,7 @@ User Stories
 	* Specify the RGBA value of the background
 	* Background disappears when text box is clicked	
 	* Textbox is always above background
+        * Cut-out in Background, area stays clickable
 
 3) As a developer I want to define a sequence of steps in a specific order and optionally define if background around the text box should be half transparent in order to structure my tutorial.
 
