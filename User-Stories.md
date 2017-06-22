@@ -4,14 +4,14 @@ We agreed that an issue with an estimate of 40 should be completed by the whole 
 User Stories
 ==========
 
-1) As a developer I want to specify a text and a position where an explanation should appear in order to illustrate functionality. **Estimate => 40**
+1) As a developer I want to specify a text and a position where an explanation should appear in order to illustrate functionality. **Estimate => 40** 
 
 ### Acceptance Criteria:
 	* Enter text as String
 	* Enter position as a block
 	* Text appears always below the rectangle (horizontally centered)
 	* Specify font color and background color for the textbox
-	* Boxs disappears when clicked
+	* Boxs disappears when clicked 
 	* Event gets triggered when box is clicked
 
 2) As a developer I want to have the option to apply a half transparent background around the text box, which accepts no clicks in order to focus the viewers attention on the text box.
@@ -46,4 +46,19 @@ User Stories
 	* Go to specific step
 	* Get current step id
 
+7) As a developer I want to specify an animation for a step that will be played when the step is shown or disappears.
+ESTIMATE = 
+### Acceptance Criteria
+        * Absolute animation (not relative)
+        * Pass an animation object to a step
+        * Animate only explanations
+       
+8) As a user I want to be able to click on a highlighted morph which advances the tutorial.
+
+### Acceptance Criteria
+        * Click on highlighted area triggers next step
+        
+9) As a developer I want to add graphics (arrows, images) to a step.
+
+10) As a developer I want to have an example tutorial.
 
