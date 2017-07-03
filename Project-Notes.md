@@ -8,7 +8,6 @@
 
 3rd Week
 ========
-* Nothing
 
 4th Week
 =========
