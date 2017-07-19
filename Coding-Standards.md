@@ -17,7 +17,7 @@
 # Methods:
 - empty line after method header
 - no period after return
-- temp. variables (if really needed) below the empty line
+- temp. variables (if really needed) below the empty line and with spaces between pipes | var |
 - use a space after the return sign
 
 # Blocks:
