@@ -56,5 +56,6 @@
 - lifecycle - any methods which are part of the objects lifecycle
 - conditions - any condition checking methods
 - computing - calculates positions and stuff
+- constructors - class site creator methods
 
 Don´t use private classification or private in method name to indicate methods accessibility - squeak is open anyway
