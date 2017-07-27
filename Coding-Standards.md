@@ -32,6 +32,7 @@
 - put ifFalse:/ ifTrue:/ ifNil: etc. on a new line after the condition
 - make the part in ifTrue/ ifFalse a one-liner -> if necessary create an extra method
   except when the method-declaration is very long, then multiple lines are allowed
+- if the block is a one-liner and there is only one case, make the whole condition a one-liner
 
 ## Example
     (a and: [b and: [c or: [d]]])
