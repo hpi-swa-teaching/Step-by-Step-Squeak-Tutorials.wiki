@@ -57,5 +57,6 @@
 - conditions - any condition checking methods
 - computing - calculates positions and stuff
 - constructors - class site creator methods
+- actions - the rest
 
 Don´t use private classification or private in method name to indicate methods accessibility - squeak is open anyway
