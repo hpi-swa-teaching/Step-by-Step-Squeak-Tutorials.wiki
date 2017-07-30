@@ -22,7 +22,7 @@
 
 # Cascading:
 - if cascading, start methods on new line after the shared scope
-- exception: when initializing new objects, don't
+- exception: when initializing new objects over severel lines, don't
 
 ## Example:
 ### Cascade:  
@@ -35,7 +35,7 @@
            label: aLabel font: self class DefaultFont;
            hResizing: #spaceFill.
 
-### Cascade at Initialization:
+### Cascade at long Initialization:
    self buttonWrapper: (Morph new
            layoutPolicy: TableLayout new;
            listDirection: #leftToRight;
@@ -54,7 +54,7 @@
 - put ifFalse:/ ifTrue:/ ifNil: etc. on a new line after the condition
 - make the part in ifTrue/ ifFalse a one-liner -> if necessary create an extra method
   except when the method-declaration is very long, then multiple lines are allowed
-- if the block is a one-liner and there is only one case, make the whole condition a one-liner
+- if the block is a one-liner and there is only one case, make the whole condition a one-liner, if the line doesn't get too long this way
 
 ## Example
     (a and: [b and: [c or: [d]]])
