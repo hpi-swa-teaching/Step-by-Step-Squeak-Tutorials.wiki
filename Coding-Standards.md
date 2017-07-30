@@ -20,6 +20,24 @@
 - temp. variables (if really needed) below the empty line and with spaces between pipes | var |
 - use a space after the return sign
 
+# Cascading:
+- if cascading, start methods on new line after the shared scope
+- exception: when intitializing new objects, don't
+
+
+## Example:
+### Cascade:  
+   self
+        firstMethod;
+        secondMethod.
+
+### Cascade at Initialization:
+   self buttonWrapper: (Morph new
+           layoutPolicy: TableLayout new;
+           listDirection: #leftToRight;
+           wrapDirection: #topToBottom;
+           ...).
+
 # Blocks:
 - if the block expects a parameter use a space after the opening bracket
 - if no parameter is expected, we dont put a space after the opening bracket
