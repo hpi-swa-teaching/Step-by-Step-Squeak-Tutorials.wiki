@@ -22,14 +22,18 @@
 
 # Cascading:
 - if cascading, start methods on new line after the shared scope
-- exception: when intitializing new objects, don't
-
+- exception: when initializing new objects, don't
 
 ## Example:
 ### Cascade:  
    self
         firstMethod;
         secondMethod.
+
+### Cascade Nr. 2:
+   self nextButton 
+           label: aLabel font: self class DefaultFont;
+           hResizing: #spaceFill.
 
 ### Cascade at Initialization:
    self buttonWrapper: (Morph new
