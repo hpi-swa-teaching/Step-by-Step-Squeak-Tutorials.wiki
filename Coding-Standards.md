@@ -5,8 +5,8 @@
 
     self startStepping: #deleteStep
             at: Time millisecondClockValue
-	    arguments: nil
-	    stepTime: self class DeleteStepTime].
+            arguments: nil
+            stepTime: self class DeleteStepTime].
 
 # Comments:
 - avoid comments whenever possible; split code into sub-methods instead
@@ -26,17 +26,20 @@
 
 ## Example:
 ### Cascade:  
-   self
+
+    self
         firstMethod;
         secondMethod.
 
 ### Cascade Nr. 2:
-   self nextButton 
+
+    self nextButton 
            label: aLabel font: self class DefaultFont;
            hResizing: #spaceFill.
 
 ### Cascade at long Initialization:
-   self buttonWrapper: (Morph new
+
+    self buttonWrapper: (Morph new
            layoutPolicy: TableLayout new;
            listDirection: #leftToRight;
            wrapDirection: #topToBottom;
@@ -57,10 +60,12 @@
 - if the block is a one-liner and there is only one case, make the whole condition a one-liner, if the line doesn't get too long this way
 
 ## Example
+### 1
     (a and: [b and: [c or: [d]]])
       ifTrue: []
       ifFalse: [].
 
+### 2
     startDeleteStepping
 
 	self wasHighlightedMorphFound 
