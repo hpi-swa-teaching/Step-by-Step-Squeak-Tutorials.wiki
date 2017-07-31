@@ -3,6 +3,7 @@
 - space before and after binary messages example: (8 @ 8)
 - when calling a method with very long declaration, put each param on new line and put spaces before each param, so it aligns after the first param
 
+## Example
     self startStepping: #deleteStep
             at: Time millisecondClockValue
             arguments: nil
